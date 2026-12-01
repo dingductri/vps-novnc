@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://amino-informative-surrey-taxation.trycloudflare.com/vnc.html
+URL       : https://configuration-brochures-institutions-release.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-11-30 16:37:47
+Created   : 2026-12-01 09:19:18
 =======================================================
