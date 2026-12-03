@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://birthday-initiative-spokesman-stage.trycloudflare.com/vnc.html
+URL       : https://prayer-harvard-beginners-crowd.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-02 07:34:41
+Created   : 2026-12-03 12:23:41
 =======================================================
